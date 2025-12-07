@@ -1,0 +1,134 @@
+/* ============================
+   REACT 19 DOCS THEME
+   ============================ */
+
+/* ---------- Colors ---------- */
+
+:root {
+  --ifm-color-primary: #149eca; /* React logo blue */
+  --ifm-font-family-base: 'Inter', system-ui, sans-serif;
+
+  /* Light mode background (not used a lot) */
+  --ifm-background-color: #ffffff;
+}
+
+/* ---------- DARK MODE ---------- */
+
+html[data-theme='dark'] {
+  --ifm-background-color: #0d1117; /* GitHub Dark */
+  --ifm-navbar-background-color: #0d1117;
+  --ifm-navbar-shadow: none;
+
+  --ifm-color-primary: #61dafb; /* React blue */
+  --ifm-heading-color: #e6edf3;
+  --ifm-font-color-base: #c9d1d9;
+}
+
+/* ------------------------------
+   MAIN PAGE CONTENT
+   ------------------------------ */
+
+.markdown {
+  color: var(--ifm-font-color-base);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+/* Rounded containers */
+.card,
+.theme-admonition,
+.theme-doc-markdown div {
+  border-radius: 12px !important;
+}
+
+/* Highlighted block surfaces */
+.theme-doc-markdown pre {
+  border-radius: 10px !important;
+  background-color: #161b22 !important;
+  padding: 1.2rem;
+}
+
+/* ------------------------------
+   SIDEBAR
+   ------------------------------ */
+
+.theme-doc-sidebar {
+  background-color: #0d1117 !important;
+  border-right: 1px solid #21262d;
+}
+
+.menu__link {
+  color: #8b949e;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+.menu__link:hover {
+  background-color: #21262d !important;
+  color: #fff;
+}
+
+.menu__link--active {
+  background-color: #238636 !important; /* Green active highlight (GitHub style) */
+  color: white !important;
+  font-weight: 600;
+}
+
+/* Category titles */
+.menu__list-item-collapsible .menu__link {
+  color: #c9d1d9 !important;
+  font-weight: 600;
+}
+
+/* ------------------------------
+   RIGHT TABLE OF CONTENTS (TOC)
+   ------------------------------ */
+
+.table-of-contents {
+  font-size: 14px;
+  border-left: 1px solid #21262d;
+  padding-left: 12px;
+}
+
+.table-of-contents__link {
+  color: #8b949e;
+}
+
+.table-of-contents__link:hover {
+  color: #61dafb;
+}
+
+.table-of-contents__link--active {
+  color: #61dafb;
+  font-weight: 500;
+}
+
+/* ------------------------------
+   NAVBAR
+   ------------------------------ */
+
+.navbar {
+  background-color: #0d1117;
+  padding: 14px 20px;
+}
+
+.navbar__title {
+  color: #61dafb !important;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.navbar__link {
+  color: #c9d1d9 !important;
+  font-size: 15px;
+}
+
+.navbar__link:hover {
+  color: #61dafb !important;
+}
+
